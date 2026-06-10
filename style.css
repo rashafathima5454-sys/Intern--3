@@ -1,0 +1,17 @@
+body{
+    background-color:#f4fff4;
+}
+
+.accordion-button:not(.collapsed){
+    background-color:#198754;
+    color:white;
+}
+
+.accordion-item{
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.alert-success{
+    border-left:5px solid #198754;
+}
